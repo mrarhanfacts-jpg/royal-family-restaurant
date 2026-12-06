@@ -1,0 +1,6 @@
+{
+  "name": "Royal Family Restaurant",
+  "description": "Royal Family Restaurant in Patna, Bihar — fine North Indian family dining, signature curries, biryanis, tandoor breads, and warm hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
